@@ -7,8 +7,9 @@
 [Bounty on make.fun](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63)
 
 One original line naming the song that lived on repeat longest and
-the exact moment that kept a thumb hovering over replay, described
-in my own words with no quoted lyrics.
+the exact moment that kept a thumb hovering over replay: a hushed
+falsetto swell worth rewinding ten seconds for, described in my own
+words with no quoted lyrics and no explanation around it.
 
 Run it with:
 

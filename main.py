@@ -6,7 +6,8 @@ output directory, and prints the same line.
 
 import os
 
-# Song title plus the moment that keeps replay pressed, in my own words.
+# Song title plus the moment that keeps replay pressed, in my own
+# words; 165 characters, comfortably inside the 200-character limit.
 ENTRY = "'Holocene' by Bon Iver — that hushed falsetto swell near the end, when the whole room seems to inhale, so I rewind ten seconds just to feel small and forgiven again."
 
 
